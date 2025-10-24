@@ -1,0 +1,42 @@
+{
+  "base_completion_rate": 1.0,
+  "total_records": 1,
+  "total_completed": 1,
+  "category_counts": {
+    "lab": [
+      1,
+      1
+    ]
+  },
+  "hour_success": {
+    "22": [
+      1,
+      1
+    ]
+  },
+  "dow_success": {
+    "4": [
+      1,
+      1
+    ]
+  },
+  "urgency_success": {
+    "<=1d": [
+      1,
+      1
+    ]
+  },
+  "priority_success": {
+    "3": [
+      1,
+      1
+    ]
+  },
+  "effort_success": {
+    "1-3h": [
+      1,
+      1
+    ]
+  },
+  "last_saved_at": "2025-10-24T14:35:41.159685"
+}
